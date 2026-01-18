@@ -1,0 +1,46 @@
+@import './variables.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.App {
+  text-align: center;
+}
+
+header {
+  background-color: var(--primary-color);
+  color: var(--accent-color);
+  padding: 1rem;
+}
+
+footer {
+  background-color: var(--secondary-color);
+  color: var(--accent-color);
+  padding: 1rem;
+  text-align: center;
+}
+
+.news-card {
+  border: 1px solid var(--secondary-color);
+  margin: 1rem;
+  padding: 1rem;
+  background-color: var(--accent-color);
+}
